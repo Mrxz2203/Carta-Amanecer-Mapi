@@ -1,50 +1,10 @@
-⚙️ Requisitos Previos e Instalación
-Requisitos:
-Node.js: v16.x o superior
-
-npm: v8.x o superior
-
-Instalación:
-Ingresar a la carpeta del proyecto:
-
-Bash
-cd carta-amanecer
-Instalar dependencias:
-
-Bash
-npm install lucide-react
-🚀 Ejecución en Desarrollo
-Para iniciar el servidor local:
-
-Bash
-npm start
-La aplicación se ejecutará automáticamente en http://localhost:3000.
-
-
-# 🎵 Carta Musical: Amanecer
-
-Una aplicación web interactiva y poética desarrollada con **React.js**[cite: 6]. Ofrece una experiencia inmersiva mediante sincronización en tiempo real entre un reproductor de audio, estrofas sincronizadas por tiempo y un diseño visual con efectos de desenfoque y gradientes[cite: 6].
-
----
-
-## 📋 Tabla de Contenidos
-
-- [🎵 Carta Musical: Amanecer](#-carta-musical-amanecer)
-  - [📋 Tabla de Contenidos](#-tabla-de-contenidos)
-  - [📌 Descripción del Proyecto](#-descripción-del-proyecto)
-  - [✨ Características Principales](#-características-principales)
-  - [🛠️ Tecnologías Utilizadas](#️-tecnologías-utilizadas)
-  - [📁 Estructura del Proyecto](#-estructura-del-proyecto)
-
----
-
-## 📌 Descripción del Proyecto
+##  Descripción del Proyecto
 
 **Carta Musical** combina la lectura lírica paso a paso con la reproducción de audio[cite: 6]. El usuario puede avanzar de forma manual página por página o activar el **modo sincronización**, el cual detecta los tiempos exactos del tema musical `amanecer.mp3` y cambia el texto mostrado automáticamente[cite: 6].
 
 ---
 
-## ✨ Características Principales
+##  Características Principales
 
 - **Sincronización Inteligente de Letra y Audio**: Avance automático de 23 secciones líricas mediante mapeo de tiempos exactos (`tiemposPaginas`)[cite: 6].
 - **Lógica de Lectura Dual**:
@@ -59,7 +19,7 @@ Una aplicación web interactiva y poética desarrollada con **React.js**[cite: 6
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+##  Tecnologías Utilizadas
 
 - **Core**: [React.js](https://reactjs.org/) (Hooks: `useState`, `useRef`, `useEffect`)[cite: 6]
 - **Iconografía**: [Lucide React](https://lucide.dev/) (`Play`, `Pause`, `ExternalLink`, `ChevronDown`, `Clock`, `Radio`)[cite: 6]
@@ -68,7 +28,7 @@ Una aplicación web interactiva y poética desarrollada con **React.js**[cite: 6
 
 ---
 
-## 📁 Estructura del Proyecto
+##  Estructura del Proyecto
 
 ```text
 carta-amanecer/
@@ -82,7 +42,7 @@ carta-amanecer/
     ├── App.js               # Renderizado del componente Carta
     ├── App.css              # Reseteo global de márgenes y contenedor App
     └── index.js             # Punto de entrada de React
-⚙️ Requisitos Previos e Instalación
+ Requisitos Previos e Instalación
 Requisitos:
 Node.js: v16.x o superior
 
@@ -97,14 +57,14 @@ Instalar dependencias necesarias:
 
 Bash
 npm install lucide-react
-🚀 Ejecución en Desarrollo
+ Ejecución en Desarrollo
 Para iniciar el servidor local:
 
 Bash
 npm start
 La aplicación se ejecutará automáticamente en http://localhost:3000.
 
-🎧 Lógica de Sincronización
+ Lógica de Sincronización
 El componente principal utiliza un objeto con intervalos numéricos en segundos para mapear la pista de audio con el texto:
 
 JavaScript
@@ -115,7 +75,7 @@ const tiemposPaginas = {
 };
 Un hook useEffect reacciona al evento timeupdate de la etiqueta HTML5 <audio> para alternar el estado currentPage cuando la opción sincronizacionActiva se encuentra habilitada[cite: 6].
 
-🎨 Diseño y Estilos (CSS)
+ Diseño y Estilos (CSS)
 Fondo con Blur e Iluminación: Uso de ::before y ::after en .carta-container con filter: blur(10px) para lograr un efecto de profundidad de campo[cite: 6].
 
 Animación latido: Aplicada al título con sombreados difuminados (text-shadow) variables[cite: 6].
